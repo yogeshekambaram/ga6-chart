@@ -1,0 +1,6 @@
+Agent instructions:
+1. Open the assigned chart in a browser.
+2. Click each date button, D01 to D12.
+3. The exact value appears as an image, so take a zoomed screenshot and read the digits.
+4. Check each value against its point on the chart.
+5. Save the assignment ID and values in report.json.
